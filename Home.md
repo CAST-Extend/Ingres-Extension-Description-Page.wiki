@@ -149,11 +149,4 @@ The following list indicates all the elements/components of the technical packag
   * Tools folder : This folder consists of Ingres Preprocessor. More information about how to run Preprocessor is mentioned above.
 
 # 8. Version of Documentation Used
-Version 2.1 of "Extension - Template description page" is used for this document
- 
- 
-
-  
- 
-
- 
+Version 2.1 of "Extension - Template description page" is used for this document. 
