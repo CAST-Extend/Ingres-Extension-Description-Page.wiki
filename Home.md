@@ -36,15 +36,6 @@ The following table gives the list of CAST AIP configurations where the Extensi
 ## 2.2 Other Technology Compatibility
 No additional information is available
 
-## 2.3 Recent Implementation
-
-|Date   | CAST Version |  Extension Version | Key Notes   |
-| ------------- | ----------------- |  ------------------ | -------------   |
-| September 2009  | V6.x   | V1.0  | Pilot for ATOS UK (on SMART app, along with ABF and OpenROAD technologies), Demo to EDS UK (same end customer as ATOS)   |
-| April 2009  | V6.2x   | V1.1  | Pilot for ATOS UK (on SMART app, along with ABF and OpenROAD technologies), Prospect : SNCF (with C client) see ATA   |
-| September 2009  | V6.3x   | V1.2  | Pilot for ATOS UK (on SMART app, along with ABF and OpenROAD technologies)   |
-| September 2016   | V7.3.x, 8.x   | v1.3   | Capgemini ( Jan 2015), Wipro or HCL (Oct 2014), Capgemini ( Oct 2012)   |
-
 # 3. Prerequisites and Installation
 
 # 3.1 Prerequisites
